@@ -22,6 +22,7 @@ public class Trade {
 
     public BigDecimal getTotalValue() {
         return price.multiply(quantity);
+
     }
 
     // Getters
